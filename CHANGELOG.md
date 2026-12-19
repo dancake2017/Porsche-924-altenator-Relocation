@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Recorded the pulley: 63 mm diameter, 17 mm bore, single V-belt, with a 5 mm spacer on the VAG alternator shaft.
 - Moved to the Porsche-924-altenator-Relocation repository, with full history.
 - The 67 mm plain spacer fills the gap between one boss and the alternator's lower lug.
 - Repository becomes the Porsche 924 alternator relocation. The intake elbow moves to `parts/intake-elbow/`.

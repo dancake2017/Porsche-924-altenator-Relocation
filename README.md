@@ -22,6 +22,7 @@ Parts and notes for relocating the alternator on a Porsche 924 and fitting a VW 
 | VW part number | `… 903 023 J`, with the first group of digits hidden in the photo |
 | Valeo numbers on the label | SG9B013 · 2542241B · 002654 |
 | Voltage | 14 V |
+| Pulley | Single V-belt, 63 mm diameter, 17 mm bore, 5 mm spacer behind it ([supplier](https://www.autoelectricsupplies.co.uk/index.php/p/63mm-diameter-17mm-bore)) |
 
 ![Alternator label](docs/alternator/label.jpg)
 
@@ -38,7 +39,7 @@ Test fit with the VW alternator:
 ## Measurements still needed
 
 1. **Alternator lower lug:** width along the bolt, and any gap left on the far side once tightened. The 67 mm plain spacer fills the gap on the other side.
-2. **Pulley:** outside diameter, and distance from the middle of the groove to the mount's flat base.
+2. **Pulley:** distance from the middle of the groove to the mount's flat base (63 mm diameter is known), and the belt section/width.
 3. **Top lug (adjuster):** spacing between its two holes, and their height above the long bolt.
 4. **Mount:** outside diameter of the bosses.
 5. **Alternator label:** the first group of digits of the VW part number, `… 903 023 J`.
