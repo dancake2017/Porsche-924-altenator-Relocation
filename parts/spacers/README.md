@@ -12,7 +12,11 @@ All sizes are in mm. Change the `SPACERS` table and run `python spacers.py` to r
 
 They fit the 924 Turbo alternator mount, with a top hat in each end boss. The 67 mm plain spacer sits on the bolt between one boss and the alternator's lower lug, and sets where the alternator sits along the bolt. See [the mount photo](../../docs/mount).
 
-## Printing (as printed, Ender 3, PETG, Cura)
+## Printing
+
+The settings below are for the PETG test-fit prints. Final parts will be PA6-CF once the fit is confirmed.
+
+### Test fit (Ender 3, PETG, Cura)
 
 - Print flange-down (the plain tube upright). No supports, raft or brim.
 - 25% honeycomb infill, 3 walls (1.2 mm), concentric top and bottom.

@@ -26,6 +26,13 @@ Parts and notes for relocating the alternator on a Porsche 924 and fitting a VW 
 
 ![Alternator label](docs/alternator/label.jpg)
 
+## Materials
+
+- **Test fitting:** PETG prints. These are the prints on the car and in the photos now.
+- **Final parts:** PA6-CF (carbon-fibre nylon), printed once test fitting is complete.
+
+PA6-CF needs a hardened nozzle, because carbon fibre wears brass quickly. It also needs a dry filament, and is best printed in an enclosure. It shrinks differently from PETG, so check bores and fits on a first part before printing the full set.
+
 ## Mount
 
 The 924 Turbo alternator mount, with the conversion spacers fitted for the VW alternator:
