@@ -49,7 +49,8 @@ Test fit with the VW alternator:
 2. **Pulley:** distance from the middle of the groove to the mount's flat base (pulley is 63 mm, 10 mm belt).
 3. **Top lug (adjuster):** spacing between its two holes, and their height above the long bolt.
 4. **Mount:** outside diameter of the bosses.
-5. **Alternator label:** the first group of digits of the VW part number, `… 903 023 J`.
+5. **Belt clearance:** with the belt fitted, the gap between the belt and the nearest fixing bolt. This decides whether the 5 mm pulley spacer needs to be thicker.
+6. **Alternator label:** the first group of digits of the VW part number, `… 903 023 J`.
 
 ## Build
 

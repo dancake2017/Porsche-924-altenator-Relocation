@@ -26,6 +26,8 @@ Source: [Auto Electric Supplies, 63 mm diameter 17 mm bore](https://www.autoelec
 | Material | Steel |
 | Profile | Symmetrical (groove centred in the hub, so it can go on either way round) |
 
+**Open question:** the 5 mm pulley spacer may change. That depends on whether the belt rubs a fixing bolt once it's fitted. A thicker spacer moves the belt line outward, away from the alternator.
+
 The pulley's overall width isn't listed. Measure it if the belt line needs it.
 
 To do: read the full VW number from the label, and measure the mounting ears and the pulley offset for the brackets.
