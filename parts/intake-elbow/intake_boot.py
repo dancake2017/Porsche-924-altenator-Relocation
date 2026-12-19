@@ -1,7 +1,7 @@
 """
 Porsche 924 air intake rubber elbow (round end -> oval end, 30 deg).
 Parametric CadQuery model. The angled breather stub with the hose clip is
-deliberately left out.
+deliberately left out: the car runs a catch can, so no breather port is needed.
 
 Run:  python3 intake_boot.py
   -> models/intake_boot.step / models/intake_boot.stl     whole part

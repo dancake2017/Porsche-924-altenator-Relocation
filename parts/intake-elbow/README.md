@@ -54,7 +54,7 @@ All exported files use this coordinate system (mm):
 
 ## Original part
 
-Photos of the original Porsche 924 rubber intake elbow that the model is measured from. The angled breather stub with the hose clip is left out of the model.
+Photos of the original Porsche 924 rubber intake elbow that the model is measured from. The angled breather stub with the hose clip is left out of the model on purpose: the car runs a catch can instead, so the elbow needs no breather connection.
 
 | | | |
 |---|---|---|
@@ -97,7 +97,7 @@ The inner flow area blends smoothly from the round end (3,847 mm²) to the oval 
 
 ## Not included
 
-- The angled breather stub with the hose clip.
+- The angled breather stub with the hose clip. It was removed because the car runs a catch can, so the elbow has no breather port.
 - The small moulded plug on the side.
 
 ## Printing

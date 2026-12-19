@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Noted that the breather stub is left out because the car runs a catch can.
 - Added photos of the original intake elbow to `parts/intake-elbow/docs/original/`.
 - Added alternator current (90 A, Valeo SG9B, to confirm) and wiring notes, including a dedicated ground strap because the alternator sits on plastic spacers.
 - Pulley spacer fixed at 5 mm (shaft machined face and pulley-to-alternator clearance). Belt alignment is to come from slotting the mount.
