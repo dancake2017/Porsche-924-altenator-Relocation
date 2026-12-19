@@ -1,0 +1,6 @@
+*.stl  binary
+*.step binary
+*.jpg  binary
+*.png  binary
+viewer/*.json linguist-generated=true
+models/* linguist-generated=true

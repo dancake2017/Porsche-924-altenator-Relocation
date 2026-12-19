@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>924 intake elbow</title>
+<meta name="claude:search" content="A rotatable 3D model of a Porsche 924 rubber air intake elbow that joins a round end to an oval end with a 30 degree bend. Drag to orbit, zoom and use view buttons; the fixed end cuffs are shown in red and the reroutable middle pipe in black. A CAD part viewer with dimensions listed beside it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111,#f3eeeb);--mute:light-dark(#5d5d5d,#b3aaa5);--acc:#ff4a1c;--line:light-dark(#e3e3e3,#2c2421);--btn:light-dark(#f2f2f2,#221a17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+header{max-width:1240px;margin:0 auto;padding:20px 16px 8px}
+h1{font:800 clamp(32px,6vw,52px)/1.05 "Sofia Sans Condensed",sans-serif;margin:0}
+header p{margin:6px 0 0;color:var(--mute);max-width:70ch}
+main{max-width:1240px;margin:0 auto;padding:8px 16px 32px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+#stage{position:relative;height:min(72vh,680px);min-height:380px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--bg);touch-action:none}
+#stage canvas{display:block;width:100%;height:100%}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button{font:600 15px "Instrument Sans",sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:6px;background:var(--btn);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+aside h2{font:800 26px/1.1 "Sofia Sans Condensed",sans-serif;margin:0 0 10px}
+.key{display:flex;gap:10px;align-items:center;margin:6px 0}
+.sw{width:18px;height:18px;border-radius:4px;flex:none}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0}
+td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:12px}
+.est{color:var(--acc)}
+small{color:var(--mute);font-size:13px;display:block}
+</style>
+</head>
+<body>
+<header>
+  <h1>924 intake elbow, raised and flattened for clearance</h1>
+  <p>Datum: origin at the centre of the oval end face, red X axis along the centre-line of the oval leg, blue Z up along the oval's long side. The round end is raised 20 mm and the middle pipe is flattened from tall to wide, lifting its bottom 24 mm, with the flow area kept the same. The blue outline is the original shape. Drag to rotate, scroll or pinch to zoom, right-drag to pan.</p>
+</header>
+<main>
+  <section>
+    <div id="stage"><div id="load">Loading model…</div></div>
+    <div class="bar" id="views"></div>
+    <div class="bar">
+      <button id="tMid" aria-pressed="true">Middle pipe</button>
+      <button id="tXray" aria-pressed="false">See-through</button>
+      <button id="tGrid" aria-pressed="true">10 mm grid</button>
+      <button id="tOrig" aria-pressed="true">Original outline</button>
+    </div>
+  </section>
+  <aside>
+    <h2>Datum</h2>
+    <table>
+      <tr><td>Origin</td><td>oval end-face centre</td></tr>
+      <tr><td>X (red)</td><td>oval leg centre-line</td></tr>
+      <tr><td>Z (blue)</td><td>oval long side</td></tr>
+      <tr><td>Y (green)</td><td>Z × X, bend towards +Y</td></tr>
+      <tr><td>Round end centre</td><td>158.5, 12.3, 20.0</td></tr>
+      <tr><td>Round end axis</td><td>0.866, 0.5, 0</td></tr>
+    </table>
+    <h2>Clearance changes</h2>
+    <table>
+      <tr><td>Round end raised along Z</td><td>+20.0</td></tr>
+      <tr><td>Pipe bottom through the middle, Z</td><td>−19.0 (was −43)</td></tr>
+      <tr><td>Middle section, height × width</td><td>69.4 × 86.7</td></tr>
+      <tr><td>Flow area along the pipe</td><td>3,770–3,847 mm²</td></tr>
+      <tr><td>Bore volume</td><td>644 cm³ (was 639)</td></tr>
+    </table>
+    <h2>What's fixed</h2>
+    <div class="key"><span class="sw" style="background:#ff4a1c"></span>End cuffs: fixed size and position</div>
+    <div class="key"><span class="sw" style="background:#2a2a2a;outline:1px solid #777"></span>Middle pipe: free to reroute</div>
+    <table>
+      <tr><td>Round end, outside</td><td>Ø78.0</td></tr>
+      <tr><td>Oval end, outside</td><td>86.0 × 69.5</td></tr>
+      <tr><td>Circumference, both ends</td><td>245</td></tr>
+      <tr><td>Wall</td><td>4.0</td></tr>
+      <tr><td>End face to bead centre</td><td>9.0</td></tr>
+      <tr><td>Straight after bead</td><td>10.0</td></tr>
+      <tr><td>Cuff length, each end</td><td>20.5</td></tr>
+      <tr><td>Angle between end axes</td><td>30°</td></tr>
+      <tr><td>Standing on round end: square to near rim end A, horizontal</td><td>77.5</td></tr>
+      <tr><td>Standing on round end: height of far rim end B</td><td>126.0</td></tr>
+      <tr><td>Oval face angle (protractor)</td><td>30°</td></tr>
+      <tr><td>Gives oval face centre: offset × height</td><td>68.6 × 143.4</td></tr>
+      <tr><td class="est">Far rim end B, horizontal reading (not used)</td><td class="est">118 (geometry says 138)</td></tr>
+      <tr><td>Oval long axis</td><td>across the bend</td></tr>
+    </table>
+    <small>All sizes in mm. The round end axis points out of the part, tilted 30° from X towards +Y. Flow area changes smoothly from the round end (3,847 mm²) to the oval end (3,770 mm²) and is never squeezed in between. The oval end position comes from rim end A (77.5 across), rim end B (126 high) and the measured 30° face.</small>
+  </aside>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+  const stage = document.getElementById('stage'), load = document.getElementById('load');
+  const dark = () => {
+    const t = document.documentElement.dataset.theme;
+    return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  };
+  const renderer = new THREE.WebGLRenderer({antialias: true, alpha: true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  stage.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(35, 1, 1, 5000);
+  camera.up.set(0, 0, 1);
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  const target = new THREE.Vector3(80, 0, 5);
+  controls.target.copy(target);
+
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x444444, 0.75));
+  const key = new THREE.DirectionalLight(0xffffff, 0.75); key.position.set(150, -200, 300); scene.add(key);
+  const rim = new THREE.DirectionalLight(0xffffff, 0.35); rim.position.set(-200, 250, 50); scene.add(rim);
+
+  const grid = new THREE.GridHelper(300, 30, 0x999999, 0xcccccc);
+  grid.rotation.x = Math.PI / 2; grid.position.set(75, 0, -55);
+  scene.add(grid);
+  // datum axes: X red along the oval long side, Y green, Z blue along the oval leg centre-line
+  const label = (txt, col, pos) => {
+    const c = document.createElement('canvas'); c.width = c.height = 64;
+    const g = c.getContext('2d'); g.fillStyle = col; g.font = 'bold 48px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt, 32, 34);
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: new THREE.CanvasTexture(c), depthTest: false}));
+    sp.scale.set(14, 14, 1); sp.position.set(...pos); sp.renderOrder = 3; scene.add(sp);
+  };
+  const axis = (from, to, col) => {
+    const dir = new THREE.Vector3(...to).sub(new THREE.Vector3(...from)), len = dir.length();
+    const a = new THREE.ArrowHelper(dir.normalize(), new THREE.Vector3(...from), len, col, 8, 5);
+    a.line.material.linewidth = 2; scene.add(a);
+  };
+  axis([-40, 0, 0], [195, 0, 0], 0xff2020); label('X', '#ff2020', [205, 0, 0]);
+  axis([0, 0, 0], [0, 0, 70], 0x1d6bff); label('Z', '#1d6bff', [0, 0, 80]);
+  axis([0, 0, 0], [0, 70, 0], 0x14a84b); label('Y', '#14a84b', [0, 80, 0]);
+
+  const mats = {
+    cuff: new THREE.MeshStandardMaterial({color: 0xff4a1c, roughness: 0.6, metalness: 0, side: THREE.DoubleSide}),
+    mid: new THREE.MeshStandardMaterial({color: 0x2a2a2a, roughness: 0.55, metalness: 0, side: THREE.DoubleSide})
+  };
+  const ghostMat = new THREE.MeshBasicMaterial({color: 0x1d6bff, wireframe: true, transparent: true, opacity: 0.35});
+  const parts = {};
+  const files = [['round_cuff', 'cuff'], ['middle', 'mid'], ['oval_cuff', 'cuff']];
+  const got = {}, total = {};
+  const progress = () => {
+    const kb = Object.values(got).reduce((a, b) => a + b, 0) / 1024;
+    load.textContent = `Loading model… ${kb.toFixed(0)} KB`;
+  };
+  // meshes are JSON {v:[x,y,z,...], f:[i,j,k,...]} exported from the CAD script
+  const fetchMesh = async name => {
+    const res = await fetch(name + '.json');
+    if (!res.ok) throw new Error(name);
+    const rd = res.body.getReader(), chunks = [];
+    got[name] = 0;
+    for (;;) { const {done, value} = await rd.read(); if (done) break; chunks.push(value); got[name] += value.length; progress(); }
+    return JSON.parse(await new Blob(chunks).text());
+  };
+  Promise.all(files.map(async ([name, m]) => {
+    const d = await fetchMesh(name);
+    let geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(d.v, 3));
+    geo.setIndex(d.f);
+    geo = geo.toNonIndexed();
+    geo.computeVertexNormals();
+    const mesh = new THREE.Mesh(geo, mats[m]);
+    parts[name] = mesh; scene.add(mesh);
+    mesh.visible = name !== 'middle' || document.getElementById('tMid').getAttribute('aria-pressed') === 'true';
+  })).then(async () => {
+    load.remove();
+    const d = await fetchMesh('original');
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(d.v, 3));
+    geo.setIndex(d.f);
+    parts.original = new THREE.Mesh(geo, ghostMat);
+    parts.original.visible = document.getElementById('tOrig').getAttribute('aria-pressed') === 'true';
+    scene.add(parts.original);
+  }, e => { load.textContent = 'Could not load the model (' + e.message + ')'; });
+
+  // end-face centre markers
+  const dot = (p, c) => { const s = new THREE.Mesh(new THREE.SphereGeometry(2.2, 16, 12), new THREE.MeshBasicMaterial({color: c})); s.position.set(...p); scene.add(s); };
+  dot([0, 0, 0], 0x1d6bff); dot([158.48, 12.27, 20], 0x1d6bff);
+
+  const views = {
+    Iso: [-150, -330, 260], 'Front (−Y)': [75, -430, 5], 'Down Z': [75, 12, 470], 'Into oval': [-380, 0, 0], 'Into round': [158.48 + 329, 12.27 + 190, 20]
+  };
+  const vbar = document.getElementById('views');
+  vbar.innerHTML = Object.keys(views).map(k => `<button data-v="${k}">${k}</button>`).join('');
+  const setView = k => {
+    const [x, y, z] = views[k];
+    if (k === 'Down Z') camera.up.set(0, 1, 0); else camera.up.set(0, 0, 1);
+    camera.position.set(x, y, z);
+    controls.target.copy(k === 'Into oval' ? new THREE.Vector3(0, 0, 0) : k === 'Into round' ? new THREE.Vector3(158.48, 12.27, 20) : target);
+    controls.update();
+  };
+  vbar.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setView(b.dataset.v); });
+
+  const toggle = (id, fn) => {
+    const b = document.getElementById(id);
+    b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); fn(on); });
+  };
+  toggle('tMid', on => { if (parts.middle) parts.middle.visible = on; });
+  toggle('tXray', on => Object.values(mats).forEach(m => { m.transparent = on; m.opacity = on ? 0.4 : 1; m.depthWrite = !on; m.needsUpdate = true; }));
+  toggle('tGrid', on => { grid.visible = on; });
+  toggle('tOrig', on => { if (parts.original) parts.original.visible = on; });
+
+  const theme = () => {
+    const d = dark();
+    mats.mid.color.set(d ? 0x6b6460 : 0x2a2a2a);
+  };
+  theme();
+  new MutationObserver(theme).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme);
+
+  const resize = () => {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  };
+  const ro = new ResizeObserver(resize); ro.observe(stage);
+  setView('Iso'); resize();
+  const loop = () => { controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop); };
+  loop();
+}
+</script>
+</body>
+</html>
