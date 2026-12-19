@@ -52,6 +52,19 @@ All exported files use this coordinate system (mm):
 - **Oval cuff:** straight, oval, 20.5 mm long with its clamp bead. Fixed at the datum.
 - **Middle pipe:** joins the cuffs. Its centre-line and cross-section can be reshaped without moving the ends.
 
+## Original part
+
+Photos of the original Porsche 924 rubber intake elbow that the model is measured from. The angled breather stub with the hose clip is left out of the model.
+
+| | | |
+|---|---|---|
+| ![Side, from above](docs/original/01_side_top.jpg) | ![Top view](docs/original/02_top_view.jpg) | ![Side with breather stub](docs/original/03_side_with_breather.jpg) |
+| Side, from above | Top view | Side, with breather stub |
+| ![Round end, side](docs/original/04_round_end_side.jpg) | ![Round end](docs/original/05_round_end.jpg) | ![Oval end](docs/original/06_oval_end.jpg) |
+| Round end, from the side | Round end (Ø78) | Oval end (86 × 69.5) |
+| ![Standing on round end](docs/original/07_side_on_standing.jpg) | ![Protractor](docs/original/08_protractor_30deg.jpg) | ![Measuring A](docs/original/09_measuring_A.jpg) |
+| Standing on its round end (overlay photo) | 30° face angle, by protractor | Measuring rim end A (75–80 mm) |
+
 ## Measurements
 
 Taken from the original part.
