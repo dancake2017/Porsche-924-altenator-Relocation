@@ -26,7 +26,10 @@ Source: [Auto Electric Supplies, 63 mm diameter 17 mm bore](https://www.autoelec
 | Material | Steel |
 | Profile | Symmetrical (groove centred in the hub, so it can go on either way round) |
 
-**Open question:** the 5 mm pulley spacer may change. That depends on whether the belt rubs a fixing bolt once it's fitted. A thicker spacer moves the belt line outward, away from the alternator.
+**The 5 mm pulley spacer is fixed.** Anything thicker and the pulley's centre no longer sits on the machined part of the alternator shaft. Anything thinner and the pulley hits the alternator. So the belt line on the alternator is set.
+
+- **Belt alignment** with the crank pulley will come from slotting the mount, not from the spacer.
+- **If the belt rubs a fixing bolt,** the fix is at the bolt (a low-profile head, a reversed bolt, or moving the bolt), not at the spacer.
 
 The pulley's overall width isn't listed. Measure it if the belt line needs it.
 

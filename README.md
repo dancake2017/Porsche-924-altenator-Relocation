@@ -26,6 +26,10 @@ Parts and notes for relocating the alternator on a Porsche 924 and fitting a VW 
 
 ![Alternator label](docs/alternator/label.jpg)
 
+## Belt alignment
+
+The 5 mm pulley spacer can't change: the shaft's machined face and the pulley-to-alternator clearance fix it. The alternator belt groove is aligned with the crank pulley by slotting the mount's fixing holes.
+
 ## Materials
 
 - **Test fitting:** PETG prints. These are the prints on the car and in the photos now.
@@ -49,7 +53,7 @@ Test fit with the VW alternator:
 2. **Pulley:** distance from the middle of the groove to the mount's flat base (pulley is 63 mm, 10 mm belt).
 3. **Top lug (adjuster):** spacing between its two holes, and their height above the long bolt.
 4. **Mount:** outside diameter of the bosses.
-5. **Belt clearance:** with the belt fitted, the gap between the belt and the nearest fixing bolt. This decides whether the 5 mm pulley spacer needs to be thicker.
+5. **Belt clearance:** with the belt fitted, the gap between the belt and the nearest fixing bolt. The 5 mm pulley spacer is fixed, so any clash is fixed at the bolt.
 6. **Alternator label:** the first group of digits of the VW part number, `… 903 023 J`.
 
 ## Build
