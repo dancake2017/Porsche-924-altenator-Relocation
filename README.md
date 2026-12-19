@@ -21,7 +21,9 @@ Parts and notes for relocating the alternator on a Porsche 924 and fitting a VW 
 | Make | Valeo (made in France) |
 | VW part number | `… 903 023 J`, with the first group of digits hidden in the photo |
 | Valeo numbers on the label | SG9B013 · 2542241B · 002654 |
-| Voltage | 14 V |
+| Voltage | 14 V, with a built-in regulator |
+| Current | 90 A (Valeo SG9B type; to confirm from the label) |
+| Wiring | B+ to battery, D+ to charge lamp, **dedicated ground strap** (mounted on plastic spacers). See [wiring](docs/alternator/wiring.md) |
 | Pulley | Steel, symmetrical, 10 mm V-belt, 63 mm diameter, 17 mm bore, 5 mm spacer behind it ([supplier](https://www.autoelectricsupplies.co.uk/index.php/p/63mm-diameter-17mm-bore)) |
 
 ![Alternator label](docs/alternator/label.jpg)

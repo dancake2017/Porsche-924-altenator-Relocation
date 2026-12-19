@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Added alternator current (90 A, Valeo SG9B, to confirm) and wiring notes, including a dedicated ground strap because the alternator sits on plastic spacers.
 - Pulley spacer fixed at 5 mm (shaft machined face and pulley-to-alternator clearance). Belt alignment is to come from slotting the mount.
 - Material plan: PETG for test fitting, PA6-CF for the final printed parts.
 - Recorded the pulley: steel, symmetrical, 10 mm V-belt, 63 mm diameter, 17 mm bore, with a 5 mm spacer on the VAG alternator shaft.

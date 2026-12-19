@@ -2,6 +2,14 @@
 
 VW 1.8T alternator, Valeo, 14 V.
 
+| Spec | Value |
+|---|---|
+| Voltage | 14 V, with a built-in regulator |
+| Current | **90 A**, from the Valeo type SG9B (SG9 = 90 A family). To confirm: the rating is also printed on the label, in the hidden part next to "14V" |
+| Pulley | 63 mm, 10 mm V-belt (below) |
+
+Wiring: see [wiring.md](wiring.md).
+
 | Label field | Reading |
 |---|---|
 | Brand | VW AG |

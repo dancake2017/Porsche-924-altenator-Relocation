@@ -10,6 +10,12 @@ Take a photo of each measurement with the tape or caliper in shot. It helps late
 - [ ] **Adjuster:** where the top lug's two holes sit relative to the engine's adjuster bracket, and how much travel is needed to tension the belt.
 - [ ] **Belt length:** run a string round the belt path at the tension point, for buying the belt.
 
+## Wiring
+
+- [ ] Plug type on the alternator: one pin (D+) or two (D+ and DFM).
+- [ ] B+ stud size, and the car's existing alternator cable size.
+- [ ] Where to run the ground strap from the alternator to the block.
+
 ## Clearance for the intake elbow
 
 - [ ] **Nearest alternator point to the elbow:** photo from above and from the side, with a ruler.
