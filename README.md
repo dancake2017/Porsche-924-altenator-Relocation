@@ -49,6 +49,8 @@ Test fit with the VW alternator:
 
 ## Measurements still needed
 
+A printable version to take to the car: [docs/on-car-checklist.md](docs/on-car-checklist.md).
+
 1. **Alternator lower lug:** width along the bolt, and any gap left on the far side once tightened. The 67 mm plain spacer fills the gap on the other side.
 2. **Pulley:** distance from the middle of the groove to the mount's flat base (pulley is 63 mm, 10 mm belt).
 3. **Top lug (adjuster):** spacing between its two holes, and their height above the long bolt.
