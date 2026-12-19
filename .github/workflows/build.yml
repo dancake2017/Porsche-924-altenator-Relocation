@@ -16,12 +16,16 @@ jobs:
       - name: Install CadQuery
         run: pip install -r requirements.txt
       - name: Build STEP, STL and viewer meshes
-        run: python intake_boot.py | tee build.log
+        run: |
+          python parts/intake-elbow/intake_boot.py | tee build.log
+          python parts/spacers/spacers.py | tee -a build.log
       - name: Check the solid is valid
-        run: grep -q "valid: True" build.log
+        run: |
+          test "$(grep -c 'valid: True' build.log)" -ge 4
+          ! grep -q 'valid: False' build.log
       - uses: actions/upload-artifact@v4
         with:
-          name: intake-elbow-models
+          name: models
           path: |
-            models/
-            viewer/*.json
+            parts/*/models/
+            parts/intake-elbow/viewer/*.json
