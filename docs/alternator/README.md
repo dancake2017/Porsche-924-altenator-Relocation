@@ -16,6 +16,16 @@ VW 1.8T alternator, Valeo, 14 V.
 
 Single V-belt pulley, **63 mm diameter, 17 mm bore**, fitted to the VAG alternator shaft with a **5 mm spacer** behind it, in place of the original ribbed pulley.
 
-Source: [Auto Electric Supplies, 63 mm diameter 17 mm bore](https://www.autoelectricsupplies.co.uk/index.php/p/63mm-diameter-17mm-bore). The belt section and pulley width haven't been recorded yet.
+Source: [Auto Electric Supplies, 63 mm diameter 17 mm bore](https://www.autoelectricsupplies.co.uk/index.php/p/63mm-diameter-17mm-bore). Supplier specification:
+
+| | |
+|---|---|
+| Outside diameter | 63 mm |
+| Belt | 10 mm V-belt |
+| Bore | 17 mm |
+| Material | Steel |
+| Profile | Symmetrical (groove centred in the hub, so it can go on either way round) |
+
+The pulley's overall width isn't listed. Measure it if the belt line needs it.
 
 To do: read the full VW number from the label, and measure the mounting ears and the pulley offset for the brackets.
