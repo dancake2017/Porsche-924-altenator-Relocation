@@ -1,7 +1,9 @@
 # Changelog
 
 ## 2026-12-19
-- Repository becomes the Porsche 924 alternator conversion. The intake elbow moves to `parts/intake-elbow/`.
+- Moved to the Porsche-924-altenator-Relocation repository, with full history.
+- The 67 mm plain spacer fills the gap between one boss and the alternator's lower lug.
+- Repository becomes the Porsche 924 alternator relocation. The intake elbow moves to `parts/intake-elbow/`.
 - Added spacers (one plain 20 × 67 mm, top hats with 33 mm and 31 mm flanges, M8 clearance) as a parametric CadQuery model in `parts/spacers/`.
 - Added a photo of the 924 Turbo alternator mount with the spacers fitted.
 - Recorded the alternator: VW 1.8T, Valeo SG9B013, VW part number ending 903 023 J.

@@ -1,4 +1,4 @@
-"""Spacers for the Porsche 924 alternator conversion (M8 clearance).
+"""Spacers for the Porsche 924 alternator relocation (M8 clearance).
 
 Re-modelled in CadQuery from the STL files that were printed:
   Spacer 1 - 67mm plain - M8 clearance.stl

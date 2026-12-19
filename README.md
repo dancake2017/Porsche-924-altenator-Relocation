@@ -1,6 +1,6 @@
-# Porsche 924 alternator conversion
+# Porsche 924 alternator relocation
 
-Parts and notes for fitting a VW 1.8T alternator (Valeo, 14 V) to a Porsche 924. Everything is parametric [CadQuery](https://github.com/CadQuery/cadquery): each part is one Python script that writes its STEP and STL files.
+Parts and notes for relocating the alternator on a Porsche 924 and fitting a VW 1.8T alternator (Valeo, 14 V) to a Porsche 924. Everything is parametric [CadQuery](https://github.com/CadQuery/cadquery): each part is one Python script that writes its STEP and STL files.
 
 ![Intake elbow preview](parts/intake-elbow/docs/preview.png)
 
@@ -34,6 +34,14 @@ The 924 Turbo alternator mount, with the conversion spacers fitted for the VW al
 Test fit with the VW alternator:
 
 ![Alternator test-fitted in the mount](docs/mount/alternator_test_fit.jpg)
+
+## Measurements still needed
+
+1. **Alternator lower lug:** width along the bolt, and any gap left on the far side once tightened. The 67 mm plain spacer fills the gap on the other side.
+2. **Pulley:** outside diameter, and distance from the middle of the groove to the mount's flat base.
+3. **Top lug (adjuster):** spacing between its two holes, and their height above the long bolt.
+4. **Mount:** outside diameter of the bosses.
+5. **Alternator label:** the first group of digits of the VW part number, `… 903 023 J`.
 
 ## Build
 
