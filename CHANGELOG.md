@@ -3,6 +3,7 @@
 ## 2026-12-19
 - Repository becomes the Porsche 924 alternator conversion. The intake elbow moves to `parts/intake-elbow/`.
 - Added spacers (one plain 20 × 67 mm, top hats with 33 mm and 31 mm flanges, M8 clearance) as a parametric CadQuery model in `parts/spacers/`.
+- Added a photo of the 924 Turbo alternator mount with the spacers fitted.
 - Recorded the alternator: VW 1.8T, Valeo SG9B013, VW part number ending 903 023 J.
 - Ends placed from measurements of the original part, standing on its round end: near rim end A 77.5 mm across, far rim end B 126 mm high, oval face at 30° (protractor).
 - Clearance version: round end raised 20 mm in Z (fuel distributor spacer); middle pipe flattened from tall-in-Z to wide-in-Y with its bottom held at Z −19, flow area kept the same along the pipe.

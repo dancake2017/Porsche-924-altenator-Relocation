@@ -10,6 +10,7 @@ Parts and notes for fitting a VW 1.8T alternator (Valeo, 14 V) to a Porsche 924.
 |---|---|---|
 | Intake elbow, reshaped to clear the alternator | [`parts/intake-elbow`](parts/intake-elbow) | Baseline from measurements, with clearance changes. Rotatable 3D viewer included |
 | Spacers: one plain, two top hats (M8 clearance) | [`parts/spacers`](parts/spacers) | Printed in PETG |
+| 924 Turbo alternator mount, with spacers fitted | [`docs/mount`](docs/mount) | Photo only, not measured yet |
 | Alternator | [`docs/alternator`](docs/alternator) | Part number recorded, first digits still to read |
 
 ## Alternator
@@ -23,6 +24,12 @@ Parts and notes for fitting a VW 1.8T alternator (Valeo, 14 V) to a Porsche 924.
 | Voltage | 14 V |
 
 ![Alternator label](docs/alternator/label.jpg)
+
+## Mount
+
+The 924 Turbo alternator mount, with the conversion spacers fitted for the VW alternator:
+
+![924 Turbo alternator mount with spacers](docs/mount/turbo_mount_with_spacers.jpg)
 
 ## Build
 
