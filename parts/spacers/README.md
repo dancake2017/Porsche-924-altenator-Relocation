@@ -10,7 +10,7 @@ Three spacers for the alternator mounting, all with an 8.4 mm bore (M8 clearance
 
 All sizes are in mm. Change the `SPACERS` table and run `python spacers.py` to rebuild `models/`.
 
-They fit the 924 Turbo alternator mount, with a top hat in each end boss. See [the mount photo](../../docs/mount).
+They fit the 924 Turbo alternator mount, with a top hat in each end boss. The 67 mm plain spacer sits on the bolt between one boss and the alternator's lower lug, and sets where the alternator sits along the bolt. See [the mount photo](../../docs/mount).
 
 ## Printing (as printed, Ender 3, PETG, Cura)
 
