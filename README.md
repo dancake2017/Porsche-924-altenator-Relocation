@@ -1,6 +1,6 @@
 # Porsche 924 alternator relocation
 
-Parts and notes for relocating the alternator on a Porsche 924 and fitting a VW 1.8T alternator (Valeo, 14 V) to a Porsche 924. Everything is parametric [CadQuery](https://github.com/CadQuery/cadquery): each part is one Python script that writes its STEP and STL files.
+Parts and notes for relocating the alternator on a Porsche 924 and fitting a VW 1.8T alternator (Valeo, 14 V) to a Porsche 924. Everything is parametric [CadQuery](https://github.com/CadQuery/cadquery): each part is one Python script that writes its STEP and STL files. The intake elbow also has a parametric FreeCAD version, with the round and oval end heights in a spreadsheet: see [`parts/intake-elbow/freecad`](parts/intake-elbow/freecad) and its [cheat sheet](parts/intake-elbow/freecad/FREECAD_CHEATSHEET.md).
 
 ![Intake elbow preview](parts/intake-elbow/docs/preview.png)
 

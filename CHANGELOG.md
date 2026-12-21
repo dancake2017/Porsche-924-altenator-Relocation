@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21
+- Added a parametric FreeCAD model of the intake elbow in `parts/intake-elbow/freecad/`: `IntakeElbow.FCStd`, built by `intake_elbow.py`, a FreeCAD port of `intake_boot.py`.
+- New parameters in its Params spreadsheet: `RoundZOffset` (round end height, default 20 mm) and `OvalZOffset` (oval end height, new, default 0 mm).
+- Added a FreeCAD cheat sheet covering setup, parameters, export and shortcuts.
+
 ## 2026-12-19
 - Noted that the breather stub is left out because the car runs a catch can.
 - Added photos of the original intake elbow to `parts/intake-elbow/docs/original/`.
