@@ -15,6 +15,24 @@ This version is reshaped for engine-bay clearance. The round end is raised 20 mm
 | `intake_boot.py` | The parametric source; rebuilds everything above |
 | `viewer/` | A rotatable 3D viewer (three.js), with the original shape as a ghost outline |
 | `docs/` | Measurement notes and a photo comparison |
+| `freecad/IntakeElbow.FCStd` | Parametric FreeCAD model, with the end heights in a spreadsheet |
+| `freecad/intake_elbow.py` | FreeCAD port of `intake_boot.py`; the FreeCAD model rebuilds from it |
+| `freecad/FREECAD_CHEATSHEET.md` | How to set up, change and export the FreeCAD model |
+
+## FreeCAD
+
+`freecad/IntakeElbow.FCStd` is a live, parametric version of the elbow for FreeCAD (tested on 26.3). It's built by `freecad/intake_elbow.py`, a port of `intake_boot.py` to FreeCAD's own geometry tools, with the same datum, sizes and flow-area rule. With the default values it matches the CadQuery build: round end at (158.5, 12.3, 20.0), internal volume 644 cm³.
+
+The end heights are in the **Params** spreadsheet:
+
+| Alias | Default | Effect |
+|---|---|---|
+| `RoundZOffset` | 20 mm | Raises the round end along Z (`ROUND_Z_OFFSET`) |
+| `OvalZOffset` | 0 mm | Raises the oval end along Z |
+
+Edit the value, then press Ctrl+R to rebuild. The other clearance settings (`Flatten`, mid-pipe bottom, bottom hold) are properties on the Elbow object.
+
+Before the first use, copy `freecad/intake_elbow.py` into your FreeCAD Mod folder, or the model opens but won't rebuild. See [the FreeCAD cheat sheet](freecad/FREECAD_CHEATSHEET.md) for this and for exporting.
 
 ## Build
 
